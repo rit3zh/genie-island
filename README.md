@@ -4,7 +4,7 @@ An app switcher for iOS that pours out of the Dynamic Island, with Metal genie a
 
 ---
 
-<!-- Drop your screen recording here -->
+https://github.com/user-attachments/assets/c967db19-ed3d-4d8a-8aac-f8297afcdbb3
 
 ## ⚙️ Installation
 
